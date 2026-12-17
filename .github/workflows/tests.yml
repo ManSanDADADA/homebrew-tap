@@ -95,8 +95,9 @@ jobs:
           test "${installed}" = "${CURRENT_VERSION}"
 
           binary="/Applications/KwikPaste.app/Contents/MacOS/$(defaults read "${plist}" CFBundleExecutable)"
-          file "${binary}"
-          file "${binary}" | grep -q "$(uname -m)"
+          arch="$(file "${binary}")"
+          echo "${arch}"
+          grep -q "$(uname -m)" <<< "${arch}"
 
       - name: Uninstall with zap
         run: |
