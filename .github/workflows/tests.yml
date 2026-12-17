@@ -107,6 +107,8 @@ jobs:
           test ! -e /Applications/KwikPaste.app
 
       - name: Style and audit
+        # 与架构无关，只在 Apple 芯片上跑；Intel runner 装 style 依赖就会超过 20 分钟。
+        if: matrix.label == 'Apple Silicon'
         env:
           # 审计会查 GitHub API；runner 共用出口 IP，匿名请求的额度常被别人用光。
           HOMEBREW_GITHUB_API_TOKEN: ${{ github.token }}
