@@ -1,9 +1,9 @@
 cask "kwikpaste" do
   arch arm: "aarch64", intel: "x64"
 
-  version "2.1.2"
-  sha256 arm:   "922f4d9a68b2c1a1829a317397ea78a36a53627b65e9042d0a4d5937d947fd53",
-         intel: "d599f1dc3aabb1fe76954c7d24eaa458392e8de28a2449dfa676ac8cef7e9402"
+  version "2.1.3"
+  sha256 arm:   "b2a9035f98f2b026f4d9c81973832ef1f6967ede58f79a235e4c3560fae8c9a0",
+         intel: "a8597e4e135607da737079ee9729e3b49be4181b74fac7142d88c516e24e07d3"
 
   url "https://github.com/ManSanDADADA/KwikPaste/releases/download/v#{version}/KwikPaste_#{version}_#{arch}.dmg"
   name "KwikPaste"
